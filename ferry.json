@@ -1,0 +1,9 @@
+{
+  "ports": "laravel/cashier",
+  "parity": "partial",
+  "missing": [
+    "Custom subscription and subscription item models (useSubscriptionModel, useSubscriptionItemModel)",
+    "Routing Cashier log messages to a dedicated log channel (CASHIER_LOGGER)",
+    "Loading remote resources in invoice PDFs (CASHIER_REMOTE_ENABLED)"
+  ]
+}
